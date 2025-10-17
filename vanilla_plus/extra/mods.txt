@@ -1,0 +1,52 @@
+#Server mod list 
+fabric-api
+
+# Optimization Mods
+# Reduces Memorry usage https://github.com/malte0811/FerriteCore/blob/main/summary.md
+ferrite-core
+
+# Improves Chunk performance
+c2me-fabric
+scalablelux
+lithium
+
+# server utils
+# backup
+fastback
+# TPS profiling
+spark
+
+# Distinct Server Side dependencies
+# Minihud Dependency
+servux
+
+# QOL Mods
+easy-shulker-boxes
+terrastorage
+trashslot
+
+# Feature and Misc
+distanthorizons:beta
+simple-voice-chat:beta
+rei
+tpa-utilities
+
+# offline mode skins
+skinrestorer
+
+# Food and Saturation Mod
+appleskin
+
+# Dependencies
+balm
+architectury-api
+puzzles-lib
+forge-config-api-port
+
+# Datapacks
+
+# This is for converting slabs back to full blocks 
+datapack:slab-back
+
+# Fast tree enchantment 
+datapack:timber-enchantment

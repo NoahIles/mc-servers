@@ -1,0 +1,36 @@
+services:
+  mc:
+    image: itzg/minecraft-server:java25-graalvm
+    container_name: vanilla-plus-mc
+    ports:
+      # Standard Minecraft port (Host:Container)
+      - "25565:25565"
+    environment:
+      TZ: "America/Los-Angelos" 
+      
+      EULA: "TRUE"
+     
+      TYPE: FABRIC
+      FABRIC_FORCE_REINSTALL: "false"
+      VERSION: "1.21.8" 
+      #FABRIC_LAUNCHER_VERSION: 1.1.0
+      FABRIC_LOADER_VERSION: 0.17.2  
+      
+      INIT_MEMORY: "3G"
+      MAX_MEMORY: "8G" 
+
+      # Datapacks and mods
+ 
+      MODRINTH_PROJECTS: "@/extra/mods.txt"
+      VANILLATWEAKS_FILE: /extra/vt-datapacks_1.json
+
+      MODRINTH_DOWNLOAD_DEPENDENCIES: required
+
+      # Optomization java flags 
+      USE_AIKAR_FLAGS: true
+      
+    volumes:
+      # Persists the server data, world, configs, and mods
+      - ./extra:/extra:ro 
+      - ./data:/data
+    restart: unless-stopped

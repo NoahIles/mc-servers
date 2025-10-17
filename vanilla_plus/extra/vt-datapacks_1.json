@@ -1,0 +1,25 @@
+{
+  "type": "datapacks",
+  "version": "1.21",
+  "packs": {
+    "gameplay": [
+      "graves"
+    ],
+    "convenience": [
+      "cauldron concrete",
+      "cauldron mud",
+      "fast leaf decay",
+      "multiplayer sleep",
+      "painting picker",
+      "storm channeling",
+      "unlock all recipes"
+    ],
+    "experimental": [
+      "afkdisplay"
+    ],
+    "teleportation": [
+      "back",
+      "spawn"
+    ]
+  }
+}
