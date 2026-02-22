@@ -12,9 +12,9 @@ services:
      
       TYPE: FABRIC
       FABRIC_FORCE_REINSTALL: "false"
-      VERSION: "1.21.8" 
+      VERSION: "1.21.10" 
       #FABRIC_LAUNCHER_VERSION: 1.1.0
-      FABRIC_LOADER_VERSION: 0.17.2  
+      #FABRIC_LOADER_VERSION: 0.17.2  
       
       INIT_MEMORY: "3G"
       MAX_MEMORY: "8G" 
@@ -22,7 +22,7 @@ services:
       # Datapacks and mods
  
       MODRINTH_PROJECTS: "@/extra/mods.txt"
-      VANILLATWEAKS_FILE: /extra/vt-datapacks_1.json
+      VANILLATWEAKS_FILE: /extra/vt-datapacks.json
 
       MODRINTH_DOWNLOAD_DEPENDENCIES: required
 

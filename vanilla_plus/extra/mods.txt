@@ -22,13 +22,11 @@ servux
 
 # QOL Mods
 easy-shulker-boxes
-terrastorage
 trashslot
 
 # Feature and Misc
 distanthorizons:beta
 simple-voice-chat:beta
-rei
 tpa-utilities
 
 # offline mode skins
