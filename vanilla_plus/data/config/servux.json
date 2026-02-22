@@ -5,8 +5,7 @@
     "structure_bounding_boxes": true,
     "servux_main": true,
     "tweaks_data": true,
-    "entity_data": true,
-    "debug_data": false
+    "entity_data": true
   },
   "hud_data": {
     "permission_level": 0,
@@ -58,9 +57,11 @@
   "entity_data": {
     "permission_level": 0,
     "nbt_query_override": false,
-    "nbt_query_permission_level": 2
-  },
-  "debug_data": {
-    "permission_level": 2
+    "nbt_query_permission_level": 2,
+    "fix_allay_gathering": true,
+    "nbt_allow_player_inventory": true,
+    "nbt_allow_player_ender_items": true,
+    "player_inventory_permission_level": 2,
+    "player_ender_items_permission_level": 2
   }
 }

@@ -3,16 +3,18 @@ fabric-api
 
 # Optimization Mods
 # Reduces Memorry usage https://github.com/malte0811/FerriteCore/blob/main/summary.md
-ferrite-core
+#ferrite-core
 
 # Improves Chunk performance
-c2me-fabric
+c2me-fabric:beta
 scalablelux
 lithium
 
 # server utils
 # backup
-fastback
+
+#fastback
+
 # TPS profiling
 spark
 
@@ -27,7 +29,8 @@ trashslot
 # Feature and Misc
 distanthorizons:beta
 simple-voice-chat:beta
-tpa-utilities
+blossomtpa
+inventory-sorting
 
 # offline mode skins
 skinrestorer
